@@ -1,0 +1,9 @@
+# Operaciones matematicas basicas
+
+# suma
+print(4+5)
+# resta
+print(10-5)
+
+# multiplicacion
+print(2*4)
